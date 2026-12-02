@@ -19,3 +19,4 @@ Para a prévia de aprovação, exporte uma página A4. Confira os 12 títulos e 
 ## Referência visual aprovada
 
 Consulte references/fazendinha-2027.pdf para ver o padrão aprovado. Adapte esse acabamento ao tema: personagens e cenário em 3D, primeiro plano com chão que sustente os personagens, elementos de fundo com profundidade e direção de luz coerente. Acrescente sombras de contato onde os personagens e objetos tocam o chão. Integre uma placa clara ao cenário para a leitura das datas. Use o PDF como referência de composição e iluminação; crie a arte própria do tema solicitado.
+Para integrar cada animal ao chão, derive a sombra dos pontos de apoio e da silhueta da pose. Mantenha o contato mais escuro sob patas apoiadas e suavize a projeção conforme se afasta, seguindo a luz da cena. Preserve a textura do solo através da sombra.
